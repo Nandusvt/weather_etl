@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.*
+.venv/
+venv/
+
+# OS / Editors
+.DS_Store
+.idea/
+.vscode/
+
+# Testing / Coverage / Tools
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+.tox/
+.eggs/
+*.egg-info/
+build/
+dist/
+
+# Airflow
+airflow/logs/
+airflow/plugins/__pycache__/
+
+# Byte-compiled caches in project subfolders
+etl/__pycache__/
+airflow/dags/__pycache__/
